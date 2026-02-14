@@ -218,7 +218,7 @@ Intelligent email system
 <!-- Footer -->
 <div align="center">
 
-## 🤝 **LET'S CONNECT & BUILD TOGETHER**
+## 🤝 **LET'S CONNECT & BUILD TOGETHER LET'S GOOO**
 
 <p>
   <a href="mailto:mandeep.codess@gmail.com">
