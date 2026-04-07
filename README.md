@@ -12,7 +12,7 @@
   
   <!-- Social Badges with Glow Effect -->
   <p>
-    <a href="mailto:mandeep.codess@gmail.com">
+    <a href="mailto:mandeepnehra.work@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" />
     </a>
     <a href="https://www.linkedin.com/in/mandeep-nehra-289224371">
