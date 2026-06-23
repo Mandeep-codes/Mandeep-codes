@@ -9,22 +9,7 @@
   
   <!-- Typing Animation -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&multiline=false&repeat=true&random=false&width=800&height=100&lines=Building+on+Solana+%F0%9F%9A%80;Rust+%2B+Blockchain+%3D+Future+%F0%9F%A6%80;Smart+Contracts+%7C+DApps+%7C+Web3+%E2%9B%93;BTech+AI+%26+Data+Science+Student+%F0%9F%8E%93" alt="Typing SVG" />
-  
-  <!-- Social Badges with Glow Effect -->
-  <p>
-    <a href="mailto:mandeepnehra.work@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" />
-    </a>
-    <a href="https://www.linkedin.com/in/mandeep-nehra-289224371">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" />
-    </a>
-    <a href="https://www.instagram.com/mandeep__nehra/">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000" />
-    </a>
-    <a href="https://github.com/Mandeep-codes">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
-    </a>
-  </p>
+
   
   <!-- Visitor Counter -->
   <img src="https://komarev.com/ghpvc/?username=Mandeep-codes&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile views" />
