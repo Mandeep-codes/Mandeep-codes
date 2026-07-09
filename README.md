@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- Animated Header -->
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=MANDEEP%20NEHRA&fontSize=70&color=0:8B5CF6,50:EC4899,100:3B82F6&stroke=FFFFFF&strokeWidth=2&animation=twinkling&fontColor=FFFFFF&desc=Full%20Stack%20%7C%20Blockchain%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=65" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=300&text=MANDEEP%20&fontSize=70&color=0:8B5CF6,50:EC4899,100:3B82F6&stroke=FFFFFF&strokeWidth=2&animation=twinkling&fontColor=FFFFFF&desc=Full%20Stack%20%7C%20Blockchain%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=65" />
   
 </div>
 
